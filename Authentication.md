@@ -42,6 +42,7 @@ API calls require the caller to be authenticated, the client needs to first obta
 |.expires|String|The JWT Token expiration DateTime|
 
 The returned access_token parameter should be used on every future API call as HTTP Header in form:
+
     Authorization: bearer 9g0sWBX_2MMPY4zxOXt0yNEanhdN98u96F_N3yo...
 
 The token is set to expire after a given amount of time. When the token has expired it won't be accepted and a new token needs to be obtained through the above procedure. You will receive HTTP Status code 401 on API calls when token expires. You don't need to wait for the server to reject your token to know it's expired since it contains the expiry time since this is reported by the resoponse to the create token request.

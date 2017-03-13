@@ -9,6 +9,8 @@
         "": ""
     }
 
+**Request Parameters**
+
 **Response**
 
     HTTP/1.1 200 OK
@@ -19,3 +21,5 @@
       ".issued": "Wed, 08 Mar 2017 15:52:30 GMT",
       ".expires": "Thu, 08 Mar 2018 15:52:30 GMT"
     }
+
+**ResponseParameters**

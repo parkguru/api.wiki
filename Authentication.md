@@ -1,3 +1,5 @@
+API calls require the caller to be authenticated, the client needs to first obtain a JWT token, this is achieved by a request to the "Get Authentication Token" endpoint supplying a set of API credentials(ID and Secret) plus a Venue's Device ID. From here on all calls that require authentication will have to include an "Authorization" header with value "bearer" followed by the JWT token.
+
 **Request**
 
     /Authorization/GetToken/
@@ -33,11 +35,12 @@
 
 |Field|Type|Description|
 |---- | ------------ | ------------|
-|access_token|String|The JWT token to be used to authenticate future API calls.|
-|token_type|String|The JWT token type. It will be "bearer"|
+|access_token|String|The JWT token to be used to authenticate future API calls|
+|token_type|String|"bearer" as JWT token type|
 |expires_in|int|The JWT Token expiration in seconds|
-|.issued|String|The JWT Token issue DateTime|
+|.issued|String|The JWT Token issued DateTime|
 |.expires|String|The JWT Token expiration DateTime|
 
 The returned access_token parameter should be used on every future API call as HTTP Header in form:
     Authorization: bearer 9g0sWBX_2MMPY4zxOXt0yNEanhdN98u96F_N3yo...
+The token is set to expire after a given amount of time. When the token has expired it won't be accepted and a new token needs to be obtained through the refresh token. See the "Refresh Authentication Token" api endpoint. You don't need to wait for the server to reject your token to know it's expired since it contains the expiry time since this is reported by the resoponse to the create token request.

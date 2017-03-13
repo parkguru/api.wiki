@@ -3,7 +3,7 @@
     /Authorization/GetToken/
     {
         "grant_type": "password",
-        "username": "DeviceID",
+        "username": "Device ID",
         "client_id": "Client ID",
         "client_secret": "Client Secret",
         "": ""

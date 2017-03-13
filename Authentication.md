@@ -5,8 +5,7 @@
         "grant_type": "password",
         "username": "Device ID",
         "client_id": "Client ID",
-        "client_secret": "Client Secret",
-        "": ""
+        "client_secret": "Client Secret"
     }
 
 **Request Parameters**
@@ -16,7 +15,7 @@
 |grant_type|String|Use the String "password"|
 |client_id|String|The API Credentials Client ID|
 |client_secret|String|The API Credentials Client Secret|
-|username|String|The Parking space "Device Id". You wiil find the "Device Id" for a Venue in Partner's administration under Venue->Availability Settings|
+|username|String|The Parking space "Device Id". You will find the "Device Id" for a Venue in Partner's administration under Venue->Availability Settings|
 
 
 **Response**
@@ -31,3 +30,14 @@
     }
 
 **Response Parameters**
+
+|Field|Type|Description|
+|---- | ------------ | ------------|
+|access_token|String|The JWT token to be used to authenticate future API calls.|
+|token_type|String|The JWT token type. It will be "bearer"|
+|expires_in|int|The JWT Token expiration in seconds|
+|.issued|String|The JWT Token issue DateTime|
+|.expires|String|The JWT Token expiration DateTime|
+
+The returned access_token parameter should be used on every future API call as HTTP Header in form:
+    Authorization: bearer 9g0sWBX_2MMPY4zxOXt0yNEanhdN98u96F_N3yo...

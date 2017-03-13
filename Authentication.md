@@ -1,5 +1,6 @@
 **Request**
 
+    /Authorization/GetToken/
     {
         "grant_type": "password",
         "username": "00:08:22:4e:ca:fb",

@@ -3,9 +3,9 @@
     /Authorization/GetToken/
     {
         "grant_type": "password",
-        "username": "00:08:22:4e:ca:fb",
-        "client_id": "C303F56A-6D6E-451E-B50A-C9831C0E19C1",
-        "client_secret": "LALA",
+        "username": "DeviceID",
+        "client_id": "Client ID",
+        "client_secret": "Client Secret",
         "": ""
     }
 

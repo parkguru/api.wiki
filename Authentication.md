@@ -22,4 +22,4 @@
       ".expires": "Thu, 08 Mar 2018 15:52:30 GMT"
     }
 
-**ResponseParameters**
+**Response Parameters**

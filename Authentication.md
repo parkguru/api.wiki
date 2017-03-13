@@ -1,4 +1,4 @@
-API calls require the caller to be authenticated, the client needs to first obtain a JWT token, this is achieved by a request to the "Get Authentication Token" endpoint supplying a set of API credentials(Client ID and Secret) plus the Venue's Device ID. From here on all calls that require authentication will have to include an "Authorization" header with value "bearer" followed by the JWT token.
+API calls require the caller to be authenticated, the client needs to first obtain a JWT token, this is achieved by a request to the "Get Authentication Token" endpoint supplying a set of API credentials(Client ID and Secret) plus a Venue's Device ID. From here on all calls that require authentication will have to include an "Authorization" header with value "bearer" followed by the JWT token.
 
 **Request**
 

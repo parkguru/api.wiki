@@ -1,2 +1,2 @@
-General
-Authentication
+* General
+* Authentication

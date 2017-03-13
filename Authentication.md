@@ -11,6 +11,13 @@
 
 **Request Parameters**
 
+|Field|Type|Description|
+|---- | ------------ | ------------|
+|grant_type|String|Use the String "password"|
+|client_id|String|The API Credentials Client ID|
+|client_secret|String|The API Credentials Client Secret|
+|username|String|The Parking space |
+
 
 **Response**
 

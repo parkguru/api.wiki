@@ -16,7 +16,7 @@
 |grant_type|String|Use the String "password"|
 |client_id|String|The API Credentials Client ID|
 |client_secret|String|The API Credentials Client Secret|
-|username|String|The Parking space |
+|username|String|The Parking space "Device Id". You wiil find the "Device Id" for a Venue in Partner's administration under Venue->Availability Settings|
 
 
 **Response**

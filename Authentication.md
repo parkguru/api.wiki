@@ -1,5 +1,6 @@
 **Response**
 
+    HTTP/1.1 200 OK
     {
       "access_token": "9g0sWBX_2MMPY4zxOXt0yNEanhdN98u96F_N3yo...",
       "token_type": "bearer",

@@ -3,6 +3,8 @@
 
 [[General]]
 
+[[Enums]]
+
 [[HTTP Response Codes]]
 
 # Authorization

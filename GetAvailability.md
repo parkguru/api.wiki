@@ -8,10 +8,8 @@ Use JWT Token adding the HTTP Header
 
 **Request**
 
-    GET /api/v1/GetAvailability/
-    {
-        "EpochTime": "The Date and time to be used"
-    }
+    GET /api/v1/GetAvailability/EpochTime/
+
 
 **Request Parameters**
 

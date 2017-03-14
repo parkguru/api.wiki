@@ -1,6 +1,7 @@
 **AvailabilityState**
 
 Possible enumeration values:
+
 |Name|Value|Description|
 |---- | ------------ | ------------|
 |Unknown|0|Unknown availability state|

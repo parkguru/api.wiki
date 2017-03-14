@@ -16,3 +16,16 @@ Use JWT Token adding the HTTP Header
 |Field|Type|Description|
 |---- | ------------ | ------------|
 |EpochTime|Integer|The Date and time to be used. Parameter is optional, missing or zero value means current datetime|
+
+**Response**
+
+    HTTP/1.1 200 OK
+    {
+[AvailabilityState]([[Enums]])
+    }
+
+**Response Parameters**
+
+|Field|Type|Description|
+|---- | ------------ | ------------|
+|access_token|String|The JWT token to be used to authenticate future API calls|

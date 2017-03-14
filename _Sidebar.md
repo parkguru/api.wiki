@@ -10,5 +10,6 @@
 
 # Methods
 [[CheckPlate]]
+
 [[GetAvailability]]
 

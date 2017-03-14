@@ -8,7 +8,7 @@ Use JWT Token adding the HTTP Header
 
 **Request**
 
-    GET /api/v1/GetAvailability/EpochTime/
+    GET https://api.parkguru.com/api/v1/GetAvailability/{EpochTime}/
 
 
 **Request Parameters**

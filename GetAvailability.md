@@ -20,12 +20,10 @@ Use JWT Token adding the HTTP Header
 **Response**
 
     HTTP/1.1 200 OK
-    {
     AvailabilityState
-    }
 
 **Response Parameters**
 
 |Field|Type|Description|
 |---- | ------------ | ------------|
-|access_token|String|The JWT token to be used to authenticate future API calls|
+||[AvailabilityState]([[Enums]])||

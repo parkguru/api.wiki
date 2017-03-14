@@ -25,4 +25,4 @@ Use JWT Token adding the HTTP Header
 
 |Field|Type|Description|
 |---- | ------------ | ------------|
-| |[AvailabilityState]([[Enums]])| |
+| |[AvailabilityState]([Enums])| |

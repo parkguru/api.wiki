@@ -2,7 +2,7 @@ API calls require the caller to be authenticated, the client needs to first obta
 
 **Request**
 
-    /Authorization/GetToken/
+   POST /Authorization/GetToken/
     {
         "grant_type": "password",
         "username": "Device ID",

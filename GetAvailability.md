@@ -19,10 +19,5 @@ Use JWT Token adding the HTTP Header
 
 **Response**
 
-    [AvailabilityState](Enums)
+[AvailabilityState](Enums)
 
-**Response Parameters**
-
-|Field|Type|Description|
-|---- | ------------ | ------------|
-| || |

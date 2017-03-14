@@ -1,4 +1,4 @@
-Search if a vehicle plate is booked for a given date and time.
+Check if a vehicle plate is booked for a given date and time.
 
 **Authorization**
 Use JWT Token adding the HTTP Header

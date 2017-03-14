@@ -24,8 +24,8 @@ Use JWT Token adding the HTTP Header
 
 **Response**
 
-    HTTP/1.1 200 OK if is booked
+if is booked HTTP/1.1 200 OK
 
-    HTTP/1.1 404 Not found if isn't booked
+if not booked HTTP/1.1 404 NOT FOUND
     
 

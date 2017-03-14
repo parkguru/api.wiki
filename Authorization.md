@@ -2,7 +2,7 @@ API calls require the caller to be authorized, the client needs to first obtain 
 
 **Request**
 
-   POST /Authorization/GetToken/
+   POST https://api.parkguru.com/Authorization/GetToken/
     {
         "grant_type": "password",
         "username": "Device ID",

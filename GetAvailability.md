@@ -21,7 +21,7 @@ Use JWT Token adding the HTTP Header
 
     HTTP/1.1 200 OK
     {
-[AvailabilityState]([[Enums]])
+    [AvailabilityState]([[Enums]])
     }
 
 **Response Parameters**

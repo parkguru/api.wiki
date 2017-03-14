@@ -2,6 +2,7 @@ Checks if a vehicle plate is booked at authenticated venue for a given date and 
 
 **Authorization**
 Use JWT Token adding the HTTP Header
+
     Authorization: bearer {Received JTW Token}
 
 **Request**

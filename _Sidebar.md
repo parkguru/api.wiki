@@ -3,6 +3,8 @@
 
 [[General]]
 
+[[HTTP Response Codes]]
+
 # Authorization
 [[Authorization]]
 

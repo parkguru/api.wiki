@@ -1,4 +1,4 @@
-Check if a vehicle plate is booked at authenticated venue for a given date and time.
+Checks if a vehicle plate is booked at authenticated venue for a given date and time.
 
 **Authorization**
 Use JWT Token adding the HTTP Header

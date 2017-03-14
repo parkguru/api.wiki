@@ -8,7 +8,7 @@ Use JWT Token adding the HTTP Header
 
 **Request**
 
-    POST /api/v1/CheckPlate/
+    POST https://api.parkguru.com/api/v1/CheckPlate/
     {
         "Plate": "Vehicle Plate",
         "EpochTime": "The Date and time to be searched"

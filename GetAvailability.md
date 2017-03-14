@@ -8,7 +8,7 @@ Use JWT Token adding the HTTP Header
 
 **Request**
 
-    POST /api/v1/CheckPlate/
+    GET /api/v1/CheckPlate/
     {
         "EpochTime": "The Date and time to be used"
     }

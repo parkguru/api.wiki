@@ -25,10 +25,5 @@ Use JWT Token adding the HTTP Header
 **Response**
 
     HTTP/1.1 200 OK
-    {
-    }
-
-
-**Response Parameters**
 
 

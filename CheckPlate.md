@@ -24,6 +24,8 @@ Use JWT Token adding the HTTP Header
 
 **Response**
 
-    HTTP/1.1 200 OK
+    HTTP/1.1 200 OK if vehicle plate is booked
 
+    HTTP/1.1 404 Not found if not booked
+    
 

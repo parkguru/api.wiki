@@ -1,20 +1,20 @@
 Get the availability state of the authenticated Venue.
 
 **Authorization**
+
 Use JWT Token adding the HTTP Header
+
     Authorization: bearer {Received JTW Token}
 
 **Request**
 
     POST /api/v1/CheckPlate/
     {
-        "Plate": "Vehicle Plate",
-        "EpochTime": "The Date and time to be searched"
+        "EpochTime": "The Date and time to be used"
     }
 
 **Request Parameters**
 
 |Field|Type|Description|
 |---- | ------------ | ------------|
-|Plate|String|The Vehicle plate or part of it|
-|EpochTime|Long|The Date and time to be searched. Parameter is optional, missing or zero value means current datetime|
+|EpochTime|Long|The Date and time to be used. Parameter is optional, missing or zero value means current datetime|

@@ -15,4 +15,4 @@ Use JWT Token adding the HTTP Header
 
 |Field|Type|Description|
 |---- | ------------ | ------------|
-|EpochTime|Long|The Date and time to be used. Parameter is optional, missing or zero value means current datetime|
+|EpochTime|Integer|The Date and time to be used. Parameter is optional, missing or zero value means current datetime|

@@ -1,5 +1,5 @@
 # Overview
-[[JSON API Reference]]
+[[Home]]
 
 [[General]]
 

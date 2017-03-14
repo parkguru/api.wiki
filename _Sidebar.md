@@ -5,3 +5,7 @@
 
 # Authorization
 [[Authorization]]
+
+# Methods
+[[Check if vehicle plate is booked]]
+
